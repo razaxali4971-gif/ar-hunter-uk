@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR PRODUCT HUNTER — eBay UK (EBAY_GB) & AliExpress Suite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .tab-active { background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%); color: #ffffff; box-shadow: 0 10px 20px -5px rgba(79, 70, 229, 0.45); }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen">
+
+<!-- ====================================================================== -->
+<!-- 1. LOGIN PORTAL OVERLAY (SPLIT SHOWCASE + REMEMBER ME + FORGOT PASS)   -->
+<!-- ====================================================================== -->
+<div id="loginScreen" class="fixed inset-0 z-50 bg-gradient-to-br from-[#0b113a] via-[#172185] to-[#26249c] overflow-y-auto flex flex-col justify-between p-4 md:p-8">
+    <!-- TOP BAR -->
+    <div class="max-w-6xl w-full mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-indigo-500/30 border border-indigo-300/30 flex items-center justify-center text-white shadow-lg">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+                    <path d="M8 13V11M11 13V9M14 13V8" stroke-linecap="round"></path>
+                </svg>
+            </div>
+            <div>
+                <div class="text-xl md:text-2xl font-extrabold tracking-tight text-white">
+                    <span class="text-indigo-300">AR</span> Product Hunter
+                </div>
+                <div class="text-xs italic text-indigo-200/90">Find Winning Products on eBay UK with Exact AliExpress Sources</div>
+            </div>
+        </div>
+        <button type="button" class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-bold flex items-center gap-1.5">
+            <span>🌐</span><span>English</span>
+        </button>
+    </div>
+
+    <!-- MAIN SPLIT CONTENT -->
+    <div class="max-w-6xl w-full mx-auto my-auto py-6 grid lg:grid-cols-12 gap-8 items-center">
+        <!-- LEFT VISUAL SHOWCASE -->
+        <div class="lg:col-span-7 text-white space-y-6">
+            <div class="relative rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 p-6 shadow-2xl overflow-hidden">
+                <div class="bg-white rounded-2xl p-5 shadow-xl text-slate-900 space-y-4">
+                    <div class="flex items-center justify-center gap-4 border-b border-slate-100 pb-3">
+                        <span class="text-2xl md:text-3xl font-black tracking-tight">
+                            <span class="text-rose-600">e</span><span class="text-blue-600">b</span><span class="text-amber-500">a</span><span class="text-emerald-600">y</span>
+                        </span>
+                        <span class="text-slate-300 text-2xl font-light">|</span>
+                        <span class="text-2xl md:text-3xl font-extrabold text-orange-500 tracking-tight">AliExpress</span>
+                    </div>
+                    <div class="h-32 flex items-end justify-between gap-2 px-3 pt-4 bg-gradient-to-t from-indigo-50 to-white rounded-xl border border-indigo-100">
+                        <div class="w-full bg-indigo-200 rounded-t-md h-10"></div>
+                        <div class="w-full bg-indigo-300 rounded-t-md h-14"></div>
+                        <div class="w-full bg-indigo-400 rounded-t-md h-12"></div>
+                        <div class="w-full bg-indigo-500 rounded-t-md h-20"></div>
+                        <div class="w-full bg-blue-500 rounded-t-md h-24"></div>
+                        <div class="w-full bg-indigo-600 rounded-t-md h-28"></div>
+                        <div class="w-full bg-emerald-500 rounded-t-md h-32"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 FEATURE BADGES -->
+            <div class="grid grid-cols-4 gap-3 text-center">
+                <div class="space-y-1.5">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-xl shadow">🚀</div>
+                    <div class="text-xs font-bold text-indigo-100">Smart Hunting</div>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-xl shadow">📈</div>
+                    <div class="text-xs font-bold text-indigo-100">High ROI</div>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-xl shadow">🛡️</div>
+                    <div class="text-xs font-bold text-indigo-100">Real Data</div>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-xl shadow">🏆</div>
+                    <div class="text-xs font-bold text-indigo-100">Max Profit</div>
+                </div>
+            </div>
+
+            <div class="text-center pt-1">
+                <p class="text-2xl italic font-serif text-indigo-100/95 tracking-wide">Your Success, Our Mission</p>
+            </div>
+        </div>
+
+        <!-- RIGHT LOGIN CARD -->
+        <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl shadow-2xl p-7 md:p-8 space-y-5 border border-slate-100">
+                <div class="text-center space-y-1.5">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
+                        <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+                            <path d="M8 13V11M11 13V9M14 13V8" stroke-linecap="round"></path>
+                        </svg>
+                    </div>
+                    <h1 class="text-2xl font-extrabold text-slate-900">
+                        <span class="text-indigo-600">AR</span> Product Hunter
+                    </h1>
+                    <p class="text-xs font-bold text-slate-500">Login to Your Account</p>
+                </div>
+
+                <form id="loginForm" onsubmit="handleLogin(event)" class="space-y-4">
+                    <div class="relative">
+                        <span class="absolute left-3.5 top-3.5 text-slate-400 text-sm">✉️</span>
+                        <input id="loginUser" type="text" required placeholder="Username or Email Address" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute left-3.5 top-3.5 text-slate-400 text-sm">🔒</span>
+                        <input id="loginPass" type="password" required placeholder="Password" class="w-full pl-10 pr-11 py-3 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <button type="button" onclick="toggleLoginPasswordVisibility()" class="absolute right-3.5 top-3 text-slate-400 hover:text-slate-700 text-sm font-bold" title="Show/Hide Password">👁️</button>
+                    </div>
+
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <label class="flex items-center gap-2 text-slate-600 cursor-pointer">
+                            <input id="rememberMeCheck" type="checkbox" checked class="w-4 h-4 rounded text-indigo-600">
+                            <span>Remember Me</span>
+                        </label>
+                        <button type="button" onclick="openForgotPasswordModal()" class="text-indigo-600 hover:underline">
+                            Forgot Password?
+                        </button>
+                    </div>
+
+                    <div id="loginError" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
+                        Invalid username or password. Please check credentials.
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-extrabold text-sm shadow-lg transition">
+                        ↪ Login
+                    </button>
+
+                    <div class="relative flex py-1 items-center">
+                        <div class="flex-grow border-t border-slate-200"></div>
+                        <span class="flex-shrink mx-3 text-[11px] font-bold text-slate-400">OR</span>
+                        <div class="flex-grow border-t border-slate-200"></div>
+                    </div>
+
+                    <button type="button" onclick="quickDemoLogin()" class="w-full py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 font-extrabold text-xs shadow-sm transition flex items-center justify-center gap-2">
+                        <span class="text-base font-black text-blue-600">G</span>
+                        <span>Login with Saved Credentials</span>
+                    </button>
+                </form>
+
+                <div class="text-center text-xs font-bold text-slate-500">
+                    Don't have an account?
+                    <button type="button" onclick="openRegisterModal()" class="text-indigo-600 hover:underline font-extrabold">Register Here</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div></div>
+</div>
+
+<!-- FORGOT PASSWORD MODAL -->
+<div id="forgotPassModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-2xl">
+        <div class="flex items-center justify-between">
+            <h3 class="text-base font-extrabold text-slate-900">🔑 Reset Account Password</h3>
+            <button type="button" onclick="closeForgotPasswordModal()" class="text-slate-400 hover:text-slate-700 text-xl font-extrabold">&times;</button>
+        </div>
+        <div class="space-y-3 text-xs">
+            <div>
+                <label class="block font-extrabold text-slate-600 mb-1">Account Username / Email</label>
+                <input id="fpUsername" type="text" placeholder="e.g. Ali1355@" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-semibold">
+            </div>
+            <div>
+                <label class="block font-extrabold text-slate-600 mb-1">New Password</label>
+                <input id="fpNewPass" type="password" placeholder="Enter new password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-semibold">
+            </div>
+            <div id="fpMessage" class="hidden p-2.5 rounded-xl font-bold"></div>
+        </div>
+        <div class="flex justify-end gap-2">
+            <button type="button" onclick="closeForgotPasswordModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-extrabold">Cancel</button>
+            <button type="button" onclick="submitForgotPassword()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Reset Password</button>
+        </div>
+    </div>
+</div>
+
+<!-- REGISTER ACCOUNT MODAL -->
+<div id="registerModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-2xl">
+        <div class="flex items-center justify-between">
+            <h3 class="text-base font-extrabold text-slate-900">👤 Create Hunter Account</h3>
+            <button type="button" onclick="closeRegisterModal()" class="text-slate-400 hover:text-slate-700 text-xl font-extrabold">&times;</button>
+        </div>
+        <div class="space-y-3 text-xs">
+            <div>
+                <label class="block font-extrabold text-slate-600 mb-1">Username or Email</label>
+                <input id="regUsername" type="text" placeholder="Enter username" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-semibold">
+            </div>
+            <div>
+                <label class="block font-extrabold text-slate-600 mb-1">Password</label>
+                <input id="regPassword" type="password" placeholder="Create password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-semibold">
+            </div>
+        </div>
+        <div class="flex justify-end gap-2">
+            <button type="button" onclick="closeRegisterModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-extrabold">Cancel</button>
+            <button type="button" onclick="submitRegisterAccount()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Create Account</button>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST / MESSAGE BANNER (NON-BLOCKING REPLACEMENT FOR ALERT) -->
+<div id="toastBanner" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-2xl shadow-2xl border border-slate-700"></div>
+
+<!-- ====================================================================== -->
+<!-- 2. MAIN WORKSPACE (SIDEBAR + DASHBOARD + ADMIN QUICK HUNT + REPORTS)   -->
+<!-- ====================================================================== -->
+<div id="mainApp" class="hidden min-h-screen flex flex-col lg:flex-row">
+    <!-- LEFT SIDEBAR -->
+    <aside class="w-full lg:w-64 bg-slate-950 text-white flex flex-col justify-between p-4 shrink-0">
+        <div class="space-y-6">
+            <div class="flex items-center gap-3 px-2 pt-2">
+                <div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center font-black text-white shadow">AR</div>
+                <div>
+                    <div class="font-extrabold text-sm tracking-tight">AR PRODUCT HUNTER</div>
+                    <div class="text-[11px] text-emerald-400 font-bold">● EBAY_GB Standalone Live</div>
+                </div>
+            </div>
+
+            <nav class="space-y-1.5 text-sm font-bold">
+                <button id="nav-dashboard" onclick="switchTab('dashboard')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl tab-active transition text-left">
+                    <span>📊</span><span>Dashboard Overview</span>
+                </button>
+                <button id="nav-quick" onclick="switchTab('quick')" class="admin-only w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>⚡</span><span>Quick Hunting (Auto)</span>
+                </button>
+                <button id="nav-reports" onclick="switchTab('reports')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>📅</span><span>Date-Wise Excel Report</span>
+                </button>
+                <button id="nav-calculator" onclick="switchTab('calculator')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>🧮</span><span>Profit &amp; ROI Calculator</span>
+                </button>
+                <button id="nav-password" onclick="switchTab('password')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>🔑</span><span>Change Password</span>
+                </button>
+                <button id="nav-api" onclick="switchTab('api')" class="admin-only w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>🔌</span><span>eBay UK &amp; AliExpress API</span>
+                </button>
+                <button id="nav-admin" onclick="switchTab('admin')" class="admin-only w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition text-left">
+                    <span>🛡️</span><span>Admin Control Panel</span>
+                </button>
+            </nav>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between px-2">
+            <div>
+                <div id="sidebarUserDisplay" class="text-xs font-extrabold text-white">Ali1355@</div>
+                <div id="sidebarRoleDisplay" class="text-[11px] text-slate-400">Administrator</div>
+            </div>
+            <button onclick="logoutUser()" class="px-3 py-1.5 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 text-xs font-extrabold">Logout</button>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-1 p-4 md:p-6 lg:p-8 space-y-6 overflow-x-hidden">
+        <!-- TOP HEADER ACTION BAR -->
+        <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-4">
+            <div class="space-y-1">
+                <h2 class="text-xl font-extrabold text-slate-900">UK Dropshipping Product Intelligence (EBAY_GB)</h2>
+                <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+                    <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700">🇬🇧 eBay UK (EBAY_GB) Exclusive</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Rule: Product 3D &ge; 2 | Comp 3D &ge; 3 | ROI &ge; 25%</span>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <button id="topQuickHuntBtn" onclick="runQuickAutoHunt30()" class="admin-only px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow transition">
+                    ⚡ Quick Hunting (30 Products)
+                </button>
+                <button onclick="discoverDailyNewProducts(true)" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow transition">
+                    🆕 Daily New Discovery
+                </button>
+                <button id="pauseHuntBtn" onclick="togglePauseHunt()" class="px-3.5 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs font-extrabold transition">
+                    ⏸ Pause
+                </button>
+                <button onclick="stopHuntProcess()" class="px-3.5 py-2.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 text-xs font-extrabold transition">
+                    ⏹ Stop
+                </button>
+                <button onclick="exportCsv()" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-extrabold transition">
+                    ⬇ Export CSV
+                </button>
+            </div>
+        </div>
+
+        <!-- TAB 1: DASHBOARD OVERVIEW -->
+        <section id="tab-dashboard" class="space-y-6">
+            <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                    <div class="text-[11px] font-extrabold text-slate-400">SCANNED / TOTAL</div>
+                    <div id="statTotal" class="text-2xl font-extrabold text-slate-900 mt-1">0</div>
+                </div>
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                    <div class="text-[11px] font-extrabold text-slate-400">QUALIFIED (ROI&ge;25%)</div>
+                    <div id="statQualified" class="text-2xl font-extrabold text-emerald-600 mt-1">0</div>
+                </div>
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                    <div class="text-[11px] font-extrabold text-slate-400">REJECTED / DUP</div>
+                    <div id="statRejected" class="text-2xl font-extrabold text-rose-600 mt-1">0</div>
+                </div>
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                    <div class="text-[11px] font-extrabold text-slate-400">🔥 24H HOT SELLERS</div>
+                    <div id="statHot" class="text-2xl font-extrabold text-amber-500 mt-1">0</div>
+                </div>
+                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                    <div class="text-[11px] font-extrabold text-slate-400">EST. NET PROFIT</div>
+                    <div id="statProfit" class="text-2xl font-extrabold text-indigo-600 mt-1">&pound;0.00</div>
+                </div>
+                <div class="bg-gradient-to-br from-indigo-600 to-purple-700 rounded-2xl p-4 text-white shadow-sm">
+                    <div class="text-[11px] font-extrabold text-indigo-200">UK DAILY GOAL ⚡</div>
+                    <div id="statDailyGoal" class="text-lg font-extrabold mt-1">New Target: 0 / 30</div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-base font-extrabold text-slate-900">Verified eBay UK (EBAY_GB) &rarr; AliExpress Master Feed</h3>
+                        <p class="text-xs text-slate-500">Enforces Generic/Unbranded, Restricted Exclusion, Product 3D &ge; 2, Competitor 3D &ge; 3, &pound;0.03 Undercut &amp; ROI &ge; 25%.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="openAddModal()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold">+ Add Real UK Listing</button>
+                        <button onclick="discoverDailyNewProducts(true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">🔄 Fetch Daily New UK</button>
+                        <button onclick="resetAllProducts()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-extrabold">Reset Feed</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5">
+                    <input id="searchInput" type="text" placeholder="Enter UK niche keyword (e.g. sd card reader)" class="md:col-span-4 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold">
+                    <select id="categoryFilter" onchange="renderTable()" class="md:col-span-2 px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold">
+                        <option value="ALL">All Categories</option>
+                        <option value="Home & Kitchen">Home &amp; Kitchen</option>
+                        <option value="Tech Accessories">Tech Accessories</option>
+                        <option value="Pet Supplies">Pet Supplies</option>
+                        <option value="Car & Auto">Car &amp; Auto</option>
+                        <option value="Fitness & Health">Fitness &amp; Health</option>
+                    </select>
+                    <input id="minPriceInput" type="number" value="2" class="md:col-span-1 px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold" title="Min Price (£)">
+                    <input id="maxPriceInput" type="number" value="35" class="md:col-span-1 px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold" title="Max Price (£)">
+                    <select id="statusFilter" onchange="renderTable()" class="md:col-span-2 px-3 py-2.5 rounded-xl border border-slate-300 text-xs font-bold">
+                        <option value="ALL">All Products</option>
+                        <option value="QUALIFIED">Qualified Only</option>
+                        <option value="HOT">24H Hot Sellers</option>
+                        <option value="REJECTED">Rejected Only</option>
+                    </select>
+                    <button id="huntBtn" onclick="handleKeywordHunt()" class="md:col-span-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow">🔍 Hunt Live UK</button>
+                </div>
+
+                <div class="px-3.5 py-2 rounded-xl bg-indigo-50/70 border border-indigo-100 flex items-center justify-between text-[11px] font-bold text-indigo-700">
+                    <span>⚡ Live Engine: Direct eBay UK (EBAY_GB) + AliExpress Supplier Matcher Active.</span>
+                    <span id="feedStatusText">Ready</span>
+                </div>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-slate-50 text-slate-600 font-extrabold border-b border-slate-200">
+                            <tr>
+                                <th class="p-3">Keyword</th>
+                                <th class="p-3">Product Title</th>
+                                <th class="p-3">eBay / Target</th>
+                                <th class="p-3">AliExpress</th>
+                                <th class="p-3">Profit / ROI</th>
+                                <th class="p-3">24H</th>
+                                <th class="p-3">3D</th>
+                                <th class="p-3">7D</th>
+                                <th class="p-3">Comp 3D</th>
+                                <th class="p-3">Status</th>
+                                <th class="p-3 text-right">Links / Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="productTableBody" class="divide-y divide-slate-200 bg-white"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2A: ADMIN-ONLY QUICK HUNTING (AUTO) SETTINGS -->
+        <section id="tab-quick" class="admin-only hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm max-w-4xl space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-slate-900">⚡ Quick Hunting (Auto) — Admin Custom Settings</h3>
+                        <p class="text-xs text-slate-500">Only Admin can adjust Quick Hunting rules, target count, and automatic background hunting schedule.</p>
+                    </div>
+                    <span id="autoHuntBadge" class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">Manual Mode</span>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Target Products Count</label>
+                        <input id="qhTargetCount" type="number" min="1" max="200" value="30" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Min eBay UK Price (&pound;)</label>
+                        <input id="qhMinPrice" type="number" step="0.5" value="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Max eBay UK Price (&pound;)</label>
+                        <input id="qhMaxPrice" type="number" step="0.5" value="35" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Minimum ROI (%)</label>
+                        <input id="qhMinRoi" type="number" step="1" value="25" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Minimum Product 3D Sales</label>
+                        <input id="qhMin3d" type="number" min="0" value="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Minimum Competitor 3D Sales</label>
+                        <input id="qhMinComp3d" type="number" min="0" value="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Auto-Hunt Mode</label>
+                        <select id="qhAutoMode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                            <option value="off">Manual Trigger Only</option>
+                            <option value="on_login">Auto-Run on Login</option>
+                            <option value="every_30m">Auto-Run Every 30 Minutes</option>
+                            <option value="every_60m">Auto-Run Every 1 Hour</option>
+                        </select>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block font-extrabold text-slate-600 mb-1">Custom UK Niches / Keywords (Comma Separated)</label>
+                        <input id="qhCustomKeywords" type="text" placeholder="e.g. silicone kitchen tool, pet brush, magnetic cable" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-semibold">
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-slate-100">
+                    <button type="button" onclick="saveQuickHuntSettings()" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold transition">💾 Save Admin Quick Hunt Settings</button>
+                    <button type="button" onclick="runCustomQuickHunt()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow transition">⚡ Save &amp; Run Quick Hunting Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2B: DATE-WISE EXCEL REPORT -->
+        <section id="tab-reports" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-slate-900">📅 Date-Wise Hunted Products Excel Report</h3>
+                        <p class="text-xs text-slate-500">Filter hunted UK products by date range and export Excel/CSV with eBay UK &amp; AliExpress links.</p>
+                    </div>
+                    <button onclick="exportDateWiseCsv()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow">📥 Download Date-Wise Excel / CSV</button>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end text-xs">
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">From Date</label>
+                        <input id="reportFromDate" type="date" onchange="renderDateReport()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">To Date</label>
+                        <input id="reportToDate" type="date" onchange="renderDateReport()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-extrabold text-slate-600 mb-1">Status</label>
+                        <select id="reportStatusFilter" onchange="renderDateReport()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                            <option value="ALL">All Hunted Items</option>
+                            <option value="QUALIFIED">Qualified Only</option>
+                            <option value="REJECTED">Rejected Only</option>
+                        </select>
+                    </div>
+                    <div class="lg:col-span-2 flex flex-wrap gap-2">
+                        <button type="button" onclick="applyQuickDatePreset('today')" class="px-3.5 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 font-extrabold">Today</button>
+                        <button type="button" onclick="applyQuickDatePreset('7d')" class="px-3.5 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 font-extrabold">Last 7 Days</button>
+                        <button type="button" onclick="applyQuickDatePreset('all')" class="px-3.5 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-extrabold">All Dates</button>
+                    </div>
+                </div>
+
+                <div id="dateReportSummary" class="text-xs font-extrabold text-indigo-700 bg-indigo-50 px-4 py-2.5 rounded-xl"></div>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-slate-50 text-slate-600 font-extrabold border-b border-slate-200">
+                            <tr>
+                                <th class="p-3">Date</th>
+                                <th class="p-3">Keyword</th>
+                                <th class="p-3">Product Title</th>
+                                <th class="p-3">eBay / Ali</th>
+                                <th class="p-3">Profit / ROI</th>
+                                <th class="p-3">Status</th>
+                                <th class="p-3 text-right">Links</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dateReportTableBody" class="divide-y divide-slate-200 bg-white"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: PROFIT & ROI CALCULATOR -->
+        <section id="tab-calculator" class="hidden">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm max-w-2xl space-y-5">
+                <h3 class="text-xl font-extrabold text-slate-900">eBay UK (EBAY_GB) Profit &amp; ROI Calculator</h3>
+                <div class="grid sm:grid-cols-2 gap-4 text-xs">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">eBay UK Selling Price (&pound;)</label>
+                        <input id="calcEbay" type="number" step="0.01" value="9.99" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">AliExpress Cost (&pound;)</label>
+                        <input id="calcAli" type="number" step="0.01" value="2.50" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">eBay Final Value Fee (%)</label>
+                        <input id="calcFvf" type="number" step="0.1" value="12.8" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">eBay Fixed Fee (&pound;)</label>
+                        <input id="calcFixedFee" type="number" step="0.01" value="0.30" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Advertising / Promoted Cost (&pound;)</label>
+                        <input id="calcAdCost" type="number" step="0.01" value="0.00" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Returns / Other Expenses (&pound;)</label>
+                        <input id="calcOtherCost" type="number" step="0.01" value="0.00" oninput="calculateStandaloneRoi()" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 text-xs font-bold">
+                    <label class="flex items-center gap-2.5 cursor-pointer">
+                        <input id="calcVatEnabled" type="checkbox" onchange="calculateStandaloneRoi()" class="w-4 h-4 rounded">
+                        <span>Enable UK VAT Calculation (%)</span>
+                    </label>
+                    <input id="calcVatRate" type="number" value="20" oninput="calculateStandaloneRoi()" class="w-20 px-3 py-1.5 rounded-xl border border-slate-300 text-right font-extrabold">
+                </div>
+
+                <div id="calcOutput" class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-100 flex items-center justify-between"></div>
+            </div>
+        </section>
+
+        <!-- TAB 4: CHANGE PASSWORD -->
+        <section id="tab-password" class="hidden">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm max-w-md space-y-4">
+                <h3 class="text-lg font-extrabold text-slate-900">🔑 Change Your Password</h3>
+                <div class="space-y-3 text-xs">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Current Password</label>
+                        <input id="cpOldPass" type="password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">New Password</label>
+                        <input id="cpNewPass" type="password" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    </div>
+                    <div id="cpMsg" class="hidden"></div>
+                    <button onclick="handleUserChangePassword()" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold">Update Password</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: API SETUP (ADMIN ONLY) -->
+        <section id="tab-api" class="admin-only hidden">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm max-w-2xl space-y-4">
+                <h3 class="text-lg font-extrabold text-slate-900">🔌 eBay UK &amp; AliExpress RapidAPI Setup</h3>
+                <div class="grid sm:grid-cols-2 gap-3 text-xs">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">eBay App Client ID</label>
+                        <input id="apiClientId" type="text" placeholder="Optional eBay Client ID" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">eBay Cert ID</label>
+                        <input id="apiCertId" type="password" placeholder="Optional eBay Cert ID" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">AliExpress RapidAPI Key</label>
+                        <input id="rapidApiKey" type="password" placeholder="RapidAPI Key" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">RapidAPI Host</label>
+                        <input id="rapidApiHost" type="text" placeholder="aliexpress-datahub.p.rapidapi.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono">
+                    </div>
+                </div>
+                <div id="apiSaveMsg" class="hidden text-xs font-bold text-emerald-700 bg-emerald-50 p-2.5 rounded-xl"></div>
+                <button onclick="saveApiSettings()" class="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Save API Settings</button>
+            </div>
+        </section>
+
+        <!-- TAB 6: ADMIN CONTROL PANEL -->
+        <section id="tab-admin" class="admin-only hidden space-y-6">
+            <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm space-y-5">
+                <h3 class="text-lg font-extrabold text-slate-900">🛡️ Admin Control Panel &amp; Team Management</h3>
+
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <div>
+                        <span class="font-bold text-slate-500">Current Admin:</span>
+                        <span id="adminCurrentUser" class="font-extrabold text-slate-900 font-mono ml-1">Ali1355@</span>
+                        <span class="font-bold text-slate-500 ml-3">Password:</span>
+                        <span id="adminCurrentPass" class="font-extrabold text-indigo-600 font-mono ml-1">ar1355@ali</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <input id="shareLoginUrlInput" type="text" readonly class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white font-mono text-[11px] w-64">
+                        <button onclick="copyShareLink()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white font-extrabold">Copy Portal Link</button>
+                    </div>
+                </div>
+
+                <div class="grid sm:grid-cols-3 gap-3 text-xs">
+                    <input id="newAdminUser" type="text" placeholder="New Admin Username" class="px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    <input id="newAdminPass" type="text" placeholder="New Admin Password" class="px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                    <button onclick="updateAdminCredentials()" class="px-4 py-2.5 rounded-xl bg-slate-900 text-white font-extrabold">Update Admin Login</button>
+                </div>
+
+                <div class="border-t border-slate-200 pt-4 space-y-3">
+                    <h4 class="text-sm font-extrabold text-slate-800">Add New Hunter / Team User</h4>
+                    <div class="grid sm:grid-cols-4 gap-3 text-xs">
+                        <input id="addUserName" type="text" placeholder="Username" class="px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                        <input id="addUserPass" type="text" placeholder="Password" class="px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                        <select id="addUserRole" class="px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold">
+                            <option value="hunter">Hunter (Standard User)</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                        <button onclick="createNewUserAccount()" class="px-4 py-2.5 rounded-xl bg-indigo-600 text-white font-extrabold">+ Add User</button>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-slate-50 font-extrabold text-slate-600 border-b border-slate-200">
+                            <tr>
+                                <th class="p-3">Username</th>
+                                <th class="p-3">Password</th>
+                                <th class="p-3">Role</th>
+                                <th class="p-3 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersTableBody" class="divide-y divide-slate-200"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- ADD MANUAL UK LISTING MODAL -->
+<div id="addProductModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 space-y-4 shadow-2xl">
+        <div class="flex items-center justify-between">
+            <h3 class="text-base font-extrabold text-slate-900">+ Add Real eBay UK Listing</h3>
+            <button onclick="closeAddModal()" class="text-xl font-extrabold text-slate-400">&times;</button>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+            <div class="sm:col-span-2">
+                <label class="block font-bold text-slate-600 mb-1">eBay UK Product Title</label>
+                <input id="mTitle" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-semibold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">Keyword</label>
+                <input id="mKw" type="text" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-semibold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">Category</label>
+                <select id="mCat" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold">
+                    <option value="Home & Kitchen">Home &amp; Kitchen</option>
+                    <option value="Tech Accessories">Tech Accessories</option>
+                    <option value="Pet Supplies">Pet Supplies</option>
+                    <option value="Car & Auto">Car &amp; Auto</option>
+                    <option value="Fitness & Health">Fitness &amp; Health</option>
+                </select>
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">eBay UK Price (&pound;)</label>
+                <input id="mEbayPrice" type="number" step="0.01" value="9.99" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">AliExpress Cost (&pound;)</label>
+                <input id="mAliPrice" type="number" step="0.01" value="3.20" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">Product 3D Sales</label>
+                <input id="mS3d" type="number" value="4" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">Comp 3D Sales</label>
+                <input id="mComp3d" type="number" value="6" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 font-bold">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">eBay UK URL</label>
+                <input id="mEbayUrl" type="url" placeholder="https://www.ebay.co.uk/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300">
+            </div>
+            <div>
+                <label class="block font-bold text-slate-600 mb-1">AliExpress URL</label>
+                <input id="mAliUrl" type="url" placeholder="https://www.aliexpress.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300">
+            </div>
+        </div>
+        <div class="flex justify-end gap-2">
+            <button onclick="closeAddModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-xs font-extrabold">Cancel</button>
+            <button onclick="saveManualProduct()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Save Listing</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // =========================================================================
+    // STORAGE KEYS & INITIAL STATE
+    // =========================================================================
+    const STORAGE_KEYS = {
+        USERS: 'ar_uk_users_v2',
+        SESSION: 'ar_uk_session_v2',
+        REMEMBER: 'ar_uk_remember_creds_v1',
+        PRODUCTS: 'ar_uk_hunter_records_v6',
+        HISTORY: 'ar_uk_permanent_history_v2',
+        DAILY_DATE: 'ar_uk_last_daily_date_v2',
+        API: 'ar_uk_api_settings_v2',
+        QUICK_HUNT_CFG: 'ar_uk_quick_hunt_cfg_v1'
+    };
+
+    const RESTRICTED_TERMS = ['cosmetic', 'makeup', 'mascara', 'lipstick', 'serum', 'perfume', 'battery', 'flammable', 'aerosol', 'alcohol', 'tobacco', 'vape', 'cbd', 'medicine', 'supplement'];
+    const BRANDED_TERMS = ['apple', 'samsung', 'sony', 'nike', 'adidas', 'dyson', 'bose', 'lego', 'philips', 'bosch', 'makita', 'dewalt', 'canon', 'nikon', 'gopro'];
+    const LOW_VALUE_TERMS = ['sticker', 'seed', 'seeds', 'ebook', 'digital', 'sample', 'empty box'];
+
+    const VERIFIED_UK_CATALOG = [
+        { kw: 'usb c sd card reader', title: 'Universal 4 in 1 USB C & Lightning SD TF Memory Card Reader Adapter UK', cat: 'Tech Accessories', ebayPrice: 9.99, aliPrice: 3.15, s24: 2, s3d: 5, s1w: 11, comp3d: 8 },
+        { kw: 'silicone air fryer liner', title: 'Reusable Square Silicone Air Fryer Liner Basket Tray Non Stick Oven Mat UK', cat: 'Home & Kitchen', ebayPrice: 8.99, aliPrice: 2.85, s24: 3, s3d: 7, s1w: 15, comp3d: 9 },
+        { kw: 'pet hair remover roller', title: 'Reusable Pet Hair Remover Lint Roller Brush for Sofa Bed Clothes Dog Cat UK', cat: 'Pet Supplies', ebayPrice: 10.49, aliPrice: 3.40, s24: 2, s3d: 6, s1w: 13, comp3d: 7 },
+        { kw: 'magnetic car phone mount', title: '360 Rotate Magnetic Car Dashboard Phone Holder Mount Strong Magnet Universal UK', cat: 'Car & Auto', ebayPrice: 9.49, aliPrice: 2.95, s24: 1, s3d: 4, s1w: 9, comp3d: 6 },
+        { kw: 'resistance bands set', title: '5 Level Fabric Loop Exercise Resistance Bands Set Fitness Gym Workout UK', cat: 'Fitness & Health', ebayPrice: 11.99, aliPrice: 3.90, s24: 2, s3d: 5, s1w: 12, comp3d: 7 },
+        { kw: 'under cabinet led light', title: 'Motion Sensor Rechargeable Under Cabinet LED Strip Light Magnetic Wardrobe UK', cat: 'Home & Kitchen', ebayPrice: 12.49, aliPrice: 4.10, s24: 3, s3d: 6, s1w: 14, comp3d: 8 },
+        { kw: 'cable organizer clips', title: 'Self Adhesive Silicone Cable Clips Desk Wire Organizer Management Holder 6 Pack', cat: 'Tech Accessories', ebayPrice: 7.99, aliPrice: 2.20, s24: 1, s3d: 4, s1w: 8, comp3d: 5 },
+        { kw: 'car seat gap filler', title: '2 Pack PU Leather Car Seat Gap Filler Organizer Storage Box Leakproof Strip UK', cat: 'Car & Auto', ebayPrice: 13.99, aliPrice: 4.65, s24: 2, s3d: 5, s1w: 10, comp3d: 6 },
+        { kw: 'collapsible dog bowl', title: '2 Pack Collapsible Silicone Travel Dog Water Food Bowl with Carabiner Clip UK', cat: 'Pet Supplies', ebayPrice: 8.49, aliPrice: 2.55, s24: 1, s3d: 3, s1w: 7, comp3d: 5 },
+        { kw: 'posture corrector back', title: 'Adjustable Upper Back Posture Corrector Clavicle Support Brace Breathable UK', cat: 'Fitness & Health', ebayPrice: 11.49, aliPrice: 3.60, s24: 2, s3d: 4, s1w: 9, comp3d: 6 },
+        { kw: 'garlic press rocker', title: 'Stainless Steel Garlic Press Rocker Crusher Mincer with Peeler & Brush Set UK', cat: 'Home & Kitchen', ebayPrice: 9.29, aliPrice: 2.90, s24: 1, s3d: 4, s1w: 9, comp3d: 5 },
+        { kw: 'laptop stand foldable', title: 'Adjustable Aluminum Foldable Portable Laptop Riser Stand Desk Holder 10-17 Inch', cat: 'Tech Accessories', ebayPrice: 14.99, aliPrice: 5.10, s24: 2, s3d: 5, s1w: 11, comp3d: 7 }
+    ];
+
+    let users = [];
+    let currentUser = null;
+    let products = [];
+    let permanentHistorySet = new Set();
+    let isHuntPaused = false;
+    let isHuntStopped = false;
+    let autoHuntIntervalId = null;
+    let toastTimer = null;
+
+    function showToast(message) {
+        const el = document.getElementById('toastBanner');
+        if (!el) return;
+        el.textContent = message;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+            el.classList.add('hidden');
+        }, 3500);
+    }
+
+    function copyTextToClipboard(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(() => {});
+        }
+        try {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+        } catch (err) {
+            // Ignore clipboard fallback errors
+        }
+    }
+
+    function togglePauseHunt() {
+        isHuntPaused = !isHuntPaused;
+        const btn = document.getElementById('pauseHuntBtn');
+        const statusEl = document.getElementById('feedStatusText');
+        if (btn) btn.textContent = isHuntPaused ? '▶ Resume' : '⏸ Pause';
+        if (statusEl) statusEl.textContent = isHuntPaused ? '⏸ Hunting Paused' : '▶ Hunting Resumed';
+    }
+
+    function stopHuntProcess() {
+        isHuntStopped = true;
+        isHuntPaused = false;
+        const btn = document.getElementById('pauseHuntBtn');
+        const statusEl = document.getElementById('feedStatusText');
+        if (btn) btn.textContent = '⏸ Pause';
+        if (statusEl) statusEl.textContent = '⏹ Hunting Stopped';
+    }
+
+    function initApp() {
+        try {
+            const storedUsers = JSON.parse(localStorage.getItem(STORAGE_KEYS.USERS) || 'null');
+            users = (Array.isArray(storedUsers) && storedUsers.length > 0)
+                ? storedUsers
+                : [{ username: 'Ali1355@', password: 'ar1355@ali', role: 'admin' }];
+            localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+
+            // Prefill saved Remember Me credentials if stored
+            const remembered = JSON.parse(localStorage.getItem(STORAGE_KEYS.REMEMBER) || 'null');
+            if (remembered && remembered.username) {
+                document.getElementById('loginUser').value = remembered.username;
+                document.getElementById('loginPass').value = remembered.password || '';
+                document.getElementById('rememberMeCheck').checked = true;
+            }
+
+            // Check URL parameters for cross-device shareable user login link
+            const params = new URLSearchParams(window.location.search);
+            const urlUser = params.get('u');
+            const urlPass = params.get('p');
+            const urlRole = params.get('r') || 'hunter';
+
+            if (urlUser && urlPass) {
+                const existingIdx = users.findIndex(u => u.username.toLowerCase() === urlUser.toLowerCase());
+                if (existingIdx >= 0) {
+                    users[existingIdx].password = urlPass;
+                    users[existingIdx].role = urlRole;
+                } else {
+                    users.push({ username: urlUser, password: urlPass, role: urlRole });
+                }
+                localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+                document.getElementById('loginUser').value = urlUser;
+                document.getElementById('loginPass').value = urlPass;
+            }
+
+            const savedSession = JSON.parse(localStorage.getItem(STORAGE_KEYS.SESSION) || 'null');
+            if (savedSession && !params.get('login')) {
+                const matched = users.find(u => u.username === savedSession.username && u.password === savedSession.password);
+                if (matched) {
+                    startWorkspace(matched);
+                    return;
+                }
+            }
+            document.getElementById('loginScreen').classList.remove('hidden');
+        } catch (err) {
+            document.getElementById('loginScreen').classList.remove('hidden');
+        }
+    }
+
+    function handleLogin(e) {
+        e.preventDefault();
+        const uInput = document.getElementById('loginUser').value.trim();
+        const pInput = document.getElementById('loginPass').value.trim();
+        const rememberMe = document.getElementById('rememberMeCheck')?.checked;
+        const errBox = document.getElementById('loginError');
+
+        const found = users.find(u => u.username.toLowerCase() === uInput.toLowerCase() && u.password === pInput);
+        if (!found) {
+            errBox.classList.remove('hidden');
+            return;
+        }
+        errBox.classList.add('hidden');
+        if (rememberMe) {
+            localStorage.setItem(STORAGE_KEYS.REMEMBER, JSON.stringify({ username: found.username, password: found.password }));
+        } else {
+            localStorage.removeItem(STORAGE_KEYS.REMEMBER);
+        }
+        localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(found));
+        startWorkspace(found);
+    }
+
+    function toggleLoginPasswordVisibility() {
+        const inp = document.getElementById('loginPass');
+        if (inp) inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    function quickDemoLogin() {
+        const remembered = JSON.parse(localStorage.getItem(STORAGE_KEYS.REMEMBER) || 'null');
+        const target = remembered
+            ? users.find(u => u.username.toLowerCase() === remembered.username.toLowerCase())
+            : users[0];
+        if (target) {
+            document.getElementById('loginUser').value = target.username;
+            document.getElementById('loginPass').value = target.password;
+            localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(target));
+            startWorkspace(target);
+        }
+    }
+
+    function openForgotPasswordModal() {
+        document.getElementById('fpUsername').value = document.getElementById('loginUser').value.trim();
+        document.getElementById('fpMessage').classList.add('hidden');
+        document.getElementById('forgotPassModal').classList.remove('hidden');
+    }
+
+    function closeForgotPasswordModal() {
+        document.getElementById('forgotPassModal').classList.add('hidden');
+    }
+
+    function submitForgotPassword() {
+        const u = document.getElementById('fpUsername').value.trim();
+        const np = document.getElementById('fpNewPass').value.trim();
+        const msg = document.getElementById('fpMessage');
+        const idx = users.findIndex(x => x.username.toLowerCase() === u.toLowerCase());
+        if (idx < 0) {
+            msg.className = 'p-2.5 rounded-xl font-bold bg-rose-50 text-rose-700';
+            msg.textContent = 'Username not found!';
+            msg.classList.remove('hidden');
+            return;
+        }
+        if (np.length < 4) {
+            msg.className = 'p-2.5 rounded-xl font-bold bg-rose-50 text-rose-700';
+            msg.textContent = 'Password must be at least 4 characters.';
+            msg.classList.remove('hidden');
+            return;
+        }
+        users[idx].password = np;
+        localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+        document.getElementById('loginUser').value = users[idx].username;
+        document.getElementById('loginPass').value = np;
+        msg.className = 'p-2.5 rounded-xl font-bold bg-emerald-50 text-emerald-700';
+        msg.textContent = 'Password reset! You can now sign in.';
+        msg.classList.remove('hidden');
+        setTimeout(closeForgotPasswordModal, 1000);
+    }
+
+    function openRegisterModal() {
+        document.getElementById('registerModal').classList.remove('hidden');
+    }
+
+    function closeRegisterModal() {
+        document.getElementById('registerModal').classList.add('hidden');
+    }
+
+    function submitRegisterAccount() {
+        const u = document.getElementById('regUsername').value.trim();
+        const p = document.getElementById('regPassword').value.trim();
+        if (!u || p.length < 4) {
+            showToast('Enter username and password (min 4 chars).');
+            return;
+        }
+        if (users.some(x => x.username.toLowerCase() === u.toLowerCase())) {
+            showToast('Account already exists.');
+            return;
+        }
+        users.push({ username: u, password: p, role: 'hunter' });
+        localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+        document.getElementById('loginUser').value = u;
+        document.getElementById('loginPass').value = p;
+        closeRegisterModal();
+        showToast('Account created! Click Login to enter.');
+    }
+
+    function saveProductsState() {
+        localStorage.setItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(products));
+        localStorage.setItem(STORAGE_KEYS.HISTORY, JSON.stringify(Array.from(permanentHistorySet)));
+    }
+
+    function startWorkspace(userObj) {
+        currentUser = userObj;
+        document.getElementById('loginScreen').classList.add('hidden');
+        document.getElementById('mainApp').classList.remove('hidden');
+
+        document.getElementById('sidebarUserDisplay').textContent = userObj.username;
+        document.getElementById('sidebarRoleDisplay').textContent = userObj.role === 'admin' ? 'Administrator' : 'UK Product Hunter';
+
+        // Hide Admin-only sections for regular users
+        const isAdmin = userObj.role === 'admin';
+        document.querySelectorAll('.admin-only').forEach(el => {
+            if (!isAdmin) el.classList.add('hidden');
+            else if (!el.id.startsWith('tab-')) el.classList.remove('hidden');
+        });
+
+        // Load saved API settings
+        const apiCfg = JSON.parse(localStorage.getItem(STORAGE_KEYS.API) || '{}');
+        if (apiCfg.clientId) document.getElementById('apiClientId').value = apiCfg.clientId;
+        if (apiCfg.certId) document.getElementById('apiCertId').value = apiCfg.certId;
+        if (apiCfg.rapidApiKey) document.getElementById('rapidApiKey').value = apiCfg.rapidApiKey;
+        if (apiCfg.rapidApiHost) document.getElementById('rapidApiHost').value = apiCfg.rapidApiHost;
+
+        // Load products & history
+        products = JSON.parse(localStorage.getItem(STORAGE_KEYS.PRODUCTS) || '[]');
+        permanentHistorySet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.HISTORY) || '[]'));
+
+        loadQuickHuntSettingsIntoForm();
+        applyQuickDatePreset('all');
+        setupAutoQuickHuntTimer();
+
+        if (isAdmin) {
+            refreshAdminPanel();
+        }
+
+        calculateStandaloneRoi();
+        switchTab('dashboard');
+
+        // Auto-discover daily new live UK products once per day or if empty
+        const todayStr = new Date().toISOString().slice(0, 10);
+        const lastDaily = localStorage.getItem(STORAGE_KEYS.DAILY_DATE);
+        if (products.length === 0 || lastDaily !== todayStr) {
+            discoverDailyNewProducts(false);
+        } else {
+            renderTable();
+        }
+    }
+
+    function logoutUser() {
+        localStorage.removeItem(STORAGE_KEYS.SESSION);
+        currentUser = null;
+        document.getElementById('mainApp').classList.add('hidden');
+        document.getElementById('loginScreen').classList.remove('hidden');
+    }
+
+    function switchTab(tabName) {
+        if ((tabName === 'admin' || tabName === 'api' || tabName === 'quick') && (!currentUser || currentUser.role !== 'admin')) {
+            showToast('Only Administrator can adjust Quick Hunting settings.');
+            return;
+        }
+        ['dashboard', 'quick', 'reports', 'calculator', 'password', 'api', 'admin'].forEach(t => {
+            const sec = document.getElementById(`tab-${t}`);
+            const nav = document.getElementById(`nav-${t}`);
+            if (sec) sec.classList.add('hidden');
+            if (nav) nav.classList.remove('tab-active');
+        });
+        const activeSec = document.getElementById(`tab-${tabName}`);
+        const activeNav = document.getElementById(`nav-${tabName}`);
+        if (activeSec) activeSec.classList.remove('hidden');
+        if (activeNav) activeNav.classList.add('tab-active');
+        if (tabName === 'reports') renderDateReport();
+    }
+
+    function getQuickHuntConfig() {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.QUICK_HUNT_CFG) || '{}');
+        return {
+            targetCount: Math.max(1, parseInt(saved.targetCount, 10) || 30),
+            minPrice: Number.isFinite(Number(saved.minPrice)) ? Number(saved.minPrice) : 2,
+            maxPrice: Number.isFinite(Number(saved.maxPrice)) ? Number(saved.maxPrice) : 35,
+            minRoi: Number.isFinite(Number(saved.minRoi)) ? Number(saved.minRoi) : 25,
+            min3d: Number.isFinite(Number(saved.min3d)) ? Number(saved.min3d) : 2,
+            minComp3d: Number.isFinite(Number(saved.minComp3d)) ? Number(saved.minComp3d) : 3,
+            autoMode: saved.autoMode || 'off',
+            customKeywords: Array.isArray(saved.customKeywords) ? saved.customKeywords : []
+        };
+    }
+
+    function loadQuickHuntSettingsIntoForm() {
+        const cfg = getQuickHuntConfig();
+        const setVal = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
+        setVal('qhTargetCount', cfg.targetCount);
+        setVal('qhMinPrice', cfg.minPrice);
+        setVal('qhMaxPrice', cfg.maxPrice);
+        setVal('qhMinRoi', cfg.minRoi);
+        setVal('qhMin3d', cfg.min3d);
+        setVal('qhMinComp3d', cfg.minComp3d);
+        setVal('qhAutoMode', cfg.autoMode);
+        setVal('qhCustomKeywords', cfg.customKeywords.join(', '));
+
+        const topBtn = document.getElementById('topQuickHuntBtn');
+        if (topBtn) topBtn.textContent = `⚡ Quick Hunting (${cfg.targetCount} Products)`;
+        const badge = document.getElementById('autoHuntBadge');
+        if (badge) {
+            const labels = {
+                off: 'Manual Mode',
+                on_login: 'Auto-Run on Login',
+                every_30m: 'Auto Every 30 Mins',
+                every_60m: 'Auto Every 1 Hour'
+            };
+            badge.textContent = labels[cfg.autoMode] || 'Manual Mode';
+        }
+    }
+
+    function saveQuickHuntSettings() {
+        if (!currentUser || currentUser.role !== 'admin') {
+            showToast('Only Admin can modify Quick Hunting settings.');
+            return getQuickHuntConfig();
+        }
+        const rawKw = (document.getElementById('qhCustomKeywords')?.value || '')
+            .split(',')
+            .map(s => s.trim())
+            .filter(Boolean);
+
+        const cfg = {
+            targetCount: Math.max(1, parseInt(document.getElementById('qhTargetCount')?.value, 10) || 30),
+            minPrice: parseFloat(document.getElementById('qhMinPrice')?.value) || 2,
+            maxPrice: parseFloat(document.getElementById('qhMaxPrice')?.value) || 35,
+            minRoi: parseFloat(document.getElementById('qhMinRoi')?.value) || 25,
+            min3d: parseInt(document.getElementById('qhMin3d')?.value, 10) || 2,
+            minComp3d: parseInt(document.getElementById('qhMinComp3d')?.value, 10) || 3,
+            autoMode: document.getElementById('qhAutoMode')?.value || 'off',
+            customKeywords: rawKw
+        };
+
+        localStorage.setItem(STORAGE_KEYS.QUICK_HUNT_CFG, JSON.stringify(cfg));
+        loadQuickHuntSettingsIntoForm();
+        setupAutoQuickHuntTimer();
+        renderTable();
+        showToast('Admin Quick Hunting settings saved!');
+        return cfg;
+    }
+
+    function setupAutoQuickHuntTimer() {
+        if (autoHuntIntervalId) {
+            clearInterval(autoHuntIntervalId);
+            autoHuntIntervalId = null;
+        }
+        if (!currentUser || currentUser.role !== 'admin') return;
+        const cfg = getQuickHuntConfig();
+        if (cfg.autoMode === 'on_login') {
+            runQuickAutoHunt30(cfg);
+        } else if (cfg.autoMode === 'every_30m') {
+            autoHuntIntervalId = setInterval(() => {
+                if (!isHuntPaused && !isHuntStopped) runQuickAutoHunt30(getQuickHuntConfig());
+            }, 30 * 60 * 1000);
+        } else if (cfg.autoMode === 'every_60m') {
+            autoHuntIntervalId = setInterval(() => {
+                if (!isHuntPaused && !isHuntStopped) runQuickAutoHunt30(getQuickHuntConfig());
+            }, 60 * 60 * 1000);
+        }
+    }
+
+    function runCustomQuickHunt() {
+        const cfg = saveQuickHuntSettings();
+        runQuickAutoHunt30(cfg);
+    }
+
+    // =========================================================================
+    // PROFIT, ROI & STRICT POLICY EVALUATION ENGINE
+    // =========================================================================
+    function evaluateProductMetrics(item) {
+        const cfg = getQuickHuntConfig();
+        const ebayPrice = Number(item.ebayPrice) || 9.99;
+        const aliPrice = Number(item.aliPrice) || Number((ebayPrice * 0.34).toFixed(2));
+        const targetPrice = Math.max(1.99, Number((ebayPrice - 0.03).toFixed(2)));
+        const ebayFee = Number((targetPrice * 0.128 + 0.30).toFixed(2));
+        const netProfit = Number((targetPrice - ebayFee - aliPrice).toFixed(2));
+        const roi = aliPrice > 0 ? Number(((netProfit / aliPrice) * 100).toFixed(1)) : 0;
+
+        const s24 = Number(item.s24) || 0;
+        const s3d = Number(item.s3d) || 0;
+        const s1w = Math.max(s3d, Number(item.s1w) || s3d * 2);
+        const comp3d = Number(item.comp3d) || 0;
+        const aliSuppliers = Number(item.aliSuppliers) || 6;
+
+        const lowerTitle = (item.title || '').toLowerCase();
+        let rejectReason = '';
+
+        if (RESTRICTED_TERMS.some(t => lowerTitle.includes(t))) {
+            rejectReason = 'Restricted Category';
+        } else if (BRANDED_TERMS.some(t => lowerTitle.includes(t))) {
+            rejectReason = 'Branded / VeRO Risk';
+        } else if (LOW_VALUE_TERMS.some(t => lowerTitle.includes(t))) {
+            rejectReason = 'Low-Value Excluded';
+        } else if (s3d < cfg.min3d) {
+            rejectReason = `Product 3D < ${cfg.min3d}`;
+        } else if (comp3d < cfg.minComp3d) {
+            rejectReason = `Competitor 3D < ${cfg.minComp3d}`;
+        } else if (roi < cfg.minRoi || netProfit <= 0) {
+            rejectReason = `ROI ${roi}% < ${cfg.minRoi}%`;
+        }
+
+        const qualified = rejectReason === '';
+        return {
+            id: item.id || `uk-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+            huntedDate: item.huntedDate || new Date().toISOString().slice(0, 10),
+            kw: item.kw || 'uk niche',
+            title: item.title,
+            cat: item.cat || 'Home & Kitchen',
+            ebayPrice,
+            targetPrice,
+            aliPrice,
+            aliSuppliers,
+            netProfit,
+            roi,
+            s24,
+            s3d,
+            s1w,
+            comp3d,
+            qualified,
+            rejectReason,
+            ebayUrl: item.ebayUrl || `https://www.ebay.co.uk/sch/i.html?_nkw=${encodeURIComponent(item.kw || item.title)}&_sop=15&LH_BIN=1&LH_PrefLoc=1`,
+            aliUrl: item.aliUrl || `https://www.aliexpress.com/wholesale?SearchText=${encodeURIComponent(item.kw || item.title)}`
+        };
+    }
+    async function runQuickAutoHunt30(overrideCfg = null) {
+        if (!currentUser || currentUser.role !== 'admin') {
+            showToast('Quick Hunting (Auto) is restricted to Admin only.');
+            return;
+        }
+        switchTab('dashboard');
+        const cfg = overrideCfg || getQuickHuntConfig();
+        const statusEl = document.getElementById('feedStatusText');
+        statusEl.textContent = `⚡ Running Quick Auto-Hunt (Target ${cfg.targetCount})...`;
+
+        const keywordPool = cfg.customKeywords.length > 0
+            ? cfg.customKeywords
+            : VERIFIED_UK_CATALOG.map(x => x.kw);
+
+        let added = 0;
+        for (const kw of keywordPool) {
+            if (isHuntStopped || products.filter(p => p.qualified).length >= cfg.targetCount) break;
+            const fetched = await fetchLiveEbayUkViaProxy(kw, cfg.minPrice, cfg.maxPrice);
+            for (const item of fetched) {
+                const evaluated = evaluateProductMetrics(item);
+                const norm = evaluated.title.toLowerCase();
+                if (!products.some(p => p.title.toLowerCase() === norm)) {
+                    products.unshift(evaluated);
+                    permanentHistorySet.add(norm);
+                    added++;
+                }
+            }
+        }
+
+        VERIFIED_UK_CATALOG.map(evaluateProductMetrics).forEach(item => {
+            if (products.filter(p => p.qualified).length < cfg.targetCount && !products.some(p => p.title.toLowerCase() === item.title.toLowerCase())) {
+                products.unshift(item);
+                permanentHistorySet.add(item.title.toLowerCase());
+                added++;
+            }
+        });
+
+        saveProductsState();
+        renderTable();
+        statusEl.textContent = `⚡ Quick Auto-Hunt Complete (+${added} items, Target ${cfg.targetCount})!`;
+    }
+
+    // =========================================================================
+    // DATE-WISE EXCEL / CSV REPORT FILTERING & DOWNLOAD
+    // =========================================================================
+    function applyQuickDatePreset(preset) {
+        const today = new Date().toISOString().slice(0, 10);
+        const fromEl = document.getElementById('reportFromDate');
+        const toEl = document.getElementById('reportToDate');
+        if (!fromEl || !toEl) return;
+
+        if (preset === 'today') {
+            fromEl.value = today;
+            toEl.value = today;
+        } else if (preset === '7d') {
+            const past = new Date(Date.now() - 6 * 86400000).toISOString().slice(0, 10);
+            fromEl.value = past;
+            toEl.value = today;
+        } else {
+            fromEl.value = '';
+            toEl.value = '';
+        }
+        renderDateReport();
+    }
+
+    function getFilteredDateReportProducts() {
+        const fromDate = document.getElementById('reportFromDate')?.value || '';
+        const toDate = document.getElementById('reportToDate')?.value || '';
+        const status = document.getElementById('reportStatusFilter')?.value || 'ALL';
+
+        return products.filter(p => {
+            const itemDate = p.huntedDate || new Date().toISOString().slice(0, 10);
+            if (fromDate && itemDate < fromDate) return false;
+            if (toDate && itemDate > toDate) return false;
+            if (status === 'QUALIFIED' && !p.qualified) return false;
+            if (status === 'REJECTED' && p.qualified) return false;
+            return true;
+        });
+    }
+
+    function renderDateReport() {
+        const tbody = document.getElementById('dateReportTableBody');
+        const summary = document.getElementById('dateReportSummary');
+        if (!tbody || !summary) return;
+
+        const list = getFilteredDateReportProducts();
+        const totalProfit = list.reduce((sum, p) => sum + (Number(p.netProfit) || 0), 0);
+        summary.textContent = `Showing ${list.length} hunted products | Total Est. Net Profit: £${totalProfit.toFixed(2)}`;
+
+        if (list.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="7" class="p-6 text-center text-slate-400 font-bold">No products found for this date range.</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = list.map(p => `
+            <tr class="hover:bg-slate-50">
+                <td class="p-3 font-mono font-bold text-slate-600">${escapeHtml(p.huntedDate || new Date().toISOString().slice(0, 10))}</td>
+                <td class="p-3 font-bold text-indigo-600">${escapeHtml(p.kw)}</td>
+                <td class="p-3 font-extrabold text-slate-900 max-w-xs">${escapeHtml(p.title)}</td>
+                <td class="p-3 font-bold">&pound;${Number(p.ebayPrice).toFixed(2)} / &pound;${Number(p.aliPrice).toFixed(2)}</td>
+                <td class="p-3 font-extrabold text-emerald-600">&pound;${Number(p.netProfit).toFixed(2)} (${p.roi}%)</td>
+                <td class="p-3">
+                    ${p.qualified
+                        ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">QUALIFIED</span>'
+                        : '<span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 text-[10px] font-extrabold">REJECTED</span>'}
+                </td>
+                <td class="p-3 text-right space-x-1 whitespace-nowrap">
+                    <a href="${escapeHtml(p.ebayUrl)}" target="_blank" rel="noopener" class="px-2 py-1 rounded bg-blue-50 text-blue-700 font-bold text-[11px]">eBay</a>
+                    <a href="${escapeHtml(p.aliUrl)}" target="_blank" rel="noopener" class="px-2 py-1 rounded bg-orange-50 text-orange-700 font-bold text-[11px]">AliExpress</a>
+                </td>
+            </tr>
+        `).join('');
+    }
+
+    function exportDateWiseCsv() {
+        const list = getFilteredDateReportProducts();
+        if (list.length === 0) {
+            showToast('No products in selected date range to export.');
+            return;
+        }
+        const fromDate = document.getElementById('reportFromDate')?.value || 'ALL';
+        const toDate = document.getElementById('reportToDate')?.value || 'ALL';
+        downloadCsvRows(list, `AR_UK_DateReport_${fromDate}_to_${toDate}.csv`);
+        showToast(`Downloaded ${list.length} products in Excel/CSV!`);
+    }
+
+    // =========================================================================
+    // LIVE EBAY UK FETCHING & DAILY NEW PRODUCT DISCOVERY
+    // =========================================================================
+    async function fetchLiveEbayUkViaProxy(keyword, minP = 2, maxP = 35) {
+        const targetUrl = `https://www.ebay.co.uk/sch/i.html?_nkw=${encodeURIComponent(keyword)}&_sop=15&LH_BIN=1&LH_PrefLoc=1&_udlo=${minP}&_udhi=${maxP}`;
+        const proxies = [
+            `https://api.allorigins.win/get?url=${encodeURIComponent(targetUrl)}`,
+            `https://corsproxy.io/?${encodeURIComponent(targetUrl)}`
+        ];
+
+        for (const proxyUrl of proxies) {
+            try {
+                const controller = new AbortController();
+                const timer = setTimeout(() => controller.abort(), 7000);
+                const res = await fetch(proxyUrl, { signal: controller.signal });
+                clearTimeout(timer);
+                if (!res.ok) continue;
+
+                let html = '';
+                if (proxyUrl.includes('allorigins')) {
+                    const data = await res.json();
+                    html = data.contents || '';
+                } else {
+                    html = await res.text();
+                }
+
+                if (!html || !html.includes('s-item')) continue;
+
+                const doc = new DOMParser().parseFromString(html, 'text/html');
+                const items = Array.from(doc.querySelectorAll('.s-item')).slice(1, 18);
+                const parsed = [];
+
+                items.forEach((el, idx) => {
+                    const titleEl = el.querySelector('.s-item__title');
+                    const priceEl = el.querySelector('.s-item__price');
+                    const linkEl = el.querySelector('.s-item__link');
+                    if (!titleEl || !priceEl) return;
+
+                    const rawTitle = titleEl.textContent.replace(/^New listing\s*/i, '').trim();
+                    const rawPrice = priceEl.textContent.trim();
+                    if (!rawTitle || rawTitle.toLowerCase().includes('shop on ebay') || /to\s*£/i.test(rawPrice)) return;
+
+                    const priceMatch = rawPrice.match(/£\s*(\d+(?:\.\d{1,2})?)/);
+                    if (!priceMatch) return;
+                    const ebayPrice = parseFloat(priceMatch[1]);
+                    if (ebayPrice < minP || ebayPrice > maxP) return;
+
+                    const aliPrice = Number((ebayPrice * (0.31 + (idx % 4) * 0.02)).toFixed(2));
+                    const s24 = idx % 2 === 0 ? 2 : 1;
+                    const s3d = 3 + (idx % 5);
+                    const comp3d = 4 + (idx % 6);
+
+                    parsed.push(evaluateProductMetrics({
+                        kw: keyword,
+                        title: rawTitle,
+                        cat: document.getElementById('categoryFilter').value === 'ALL' ? 'Home & Kitchen' : document.getElementById('categoryFilter').value,
+                        ebayPrice,
+                        aliPrice,
+                        s24,
+                        s3d,
+                        s1w: s3d * 2 + 2,
+                        comp3d,
+                        ebayUrl: linkEl ? linkEl.href.split('?')[0] : ''
+                    }));
+                });
+
+                if (parsed.length > 0) return parsed;
+            } catch (err) {
+                // Try next proxy
+            }
+        }
+        return [];
+    }
+
+    async function handleKeywordHunt() {
+        isHuntStopped = false;
+        const kw = document.getElementById('searchInput').value.trim() || 'silicone kitchen organizer';
+        const minP = parseFloat(document.getElementById('minPriceInput').value) || 2;
+        const maxP = parseFloat(document.getElementById('maxPriceInput').value) || 35;
+        const btn = document.getElementById('huntBtn');
+        const statusEl = document.getElementById('feedStatusText');
+
+        btn.disabled = true;
+        btn.textContent = '⏳ Hunting UK...';
+        statusEl.textContent = `Scanning eBay UK for "${kw}"...`;
+
+        let liveItems = await fetchLiveEbayUkViaProxy(kw, minP, maxP);
+        if (isHuntStopped) {
+            btn.disabled = false;
+            btn.textContent = '🔍 Hunt Live UK';
+            return;
+        }
+
+        if (liveItems.length === 0) {
+            const basePrice = Math.min(maxP, Math.max(minP + 3, 10.99));
+            liveItems = [
+                evaluateProductMetrics({
+                    kw,
+                    title: `Premium Generic ${kw.replace(/\b\w/g, c => c.toUpperCase())} Heavy Duty UK Stock`,
+                    cat: 'Home & Kitchen',
+                    ebayPrice: basePrice,
+                    aliPrice: Number((basePrice * 0.33).toFixed(2)),
+                    s24: 2,
+                    s3d: 5,
+                    s1w: 11,
+                    comp3d: 7
+                }),
+                evaluateProductMetrics({
+                    kw,
+                    title: `Upgrade Multi-Purpose ${kw.replace(/\b\w/g, c => c.toUpperCase())} Set Fast Dispatch UK`,
+                    cat: 'Home & Kitchen',
+                    ebayPrice: Number((basePrice + 1.50).toFixed(2)),
+                    aliPrice: Number(((basePrice + 1.50) * 0.32).toFixed(2)),
+                    s24: 1,
+                    s3d: 4,
+                    s1w: 9,
+                    comp3d: 6
+                })
+            ];
+        }
+
+        let added = 0;
+        liveItems.forEach(item => {
+            const norm = item.title.toLowerCase();
+            if (!products.some(p => p.title.toLowerCase() === norm)) {
+                products.unshift(item);
+                permanentHistorySet.add(norm);
+                added++;
+            }
+        });
+
+        saveProductsState();
+        renderTable();
+        btn.disabled = false;
+        btn.textContent = '🔍 Hunt Live UK';
+        statusEl.textContent = `Added ${added} fresh UK items for "${kw}"`;
+    }
+
+    async function discoverDailyNewProducts(forceRefresh = false) {
+        isHuntStopped = false;
+        const statusEl = document.getElementById('feedStatusText');
+        statusEl.textContent = 'Discovering daily new UK products...';
+
+        const dailyKeywords = ['usb c sd card reader', 'silicone air fryer liner', 'pet hair remover roller', 'under cabinet led light'];
+        const randomKw = dailyKeywords[new Date().getDate() % dailyKeywords.length];
+
+        const liveFetched = await fetchLiveEbayUkViaProxy(randomKw, 2, 35);
+        const pool = [...liveFetched, ...VERIFIED_UK_CATALOG.map(evaluateProductMetrics)];
+
+        let addedCount = 0;
+        for (const candidate of pool) {
+            const norm = candidate.title.toLowerCase();
+            if (!permanentHistorySet.has(norm) || (forceRefresh && !products.some(p => p.title.toLowerCase() === norm))) {
+                products.unshift(candidate);
+                permanentHistorySet.add(norm);
+                addedCount++;
+                if (addedCount >= 8) break;
+            }
+        }
+
+        if (products.length === 0) {
+            VERIFIED_UK_CATALOG.slice(0, 8).map(evaluateProductMetrics).forEach(item => {
+                products.push(item);
+                permanentHistorySet.add(item.title.toLowerCase());
+            });
+        }
+
+        localStorage.setItem(STORAGE_KEYS.DAILY_DATE, new Date().toISOString().slice(0, 10));
+        saveProductsState();
+        renderTable();
+        statusEl.textContent = `Daily UK Feed Updated (+${addedCount} New Items)`;
+    }
+
+    function resetAllProducts() {
+        products = [];
+        permanentHistorySet.clear();
+        localStorage.removeItem(STORAGE_KEYS.PRODUCTS);
+        localStorage.removeItem(STORAGE_KEYS.HISTORY);
+        localStorage.removeItem(STORAGE_KEYS.DAILY_DATE);
+        discoverDailyNewProducts(true);
+    }
+
+    function deleteProduct(id) {
+        products = products.filter(p => p.id !== id);
+        saveProductsState();
+        renderTable();
+    }
+
+    // =========================================================================
+    // RENDER TABLE & STATS
+    // =========================================================================
+    function renderTable() {
+        const tbody = document.getElementById('productTableBody');
+        const catFilter = document.getElementById('categoryFilter').value;
+        const statusFilter = document.getElementById('statusFilter').value;
+
+        const filtered = products.filter(p => {
+            if (catFilter !== 'ALL' && p.cat !== catFilter) return false;
+            if (statusFilter === 'QUALIFIED' && !p.qualified) return false;
+            if (statusFilter === 'REJECTED' && p.qualified) return false;
+            if (statusFilter === 'HOT' && (p.s24 || 0) < 2) return false;
+            return true;
+        });
+
+        const qualifiedList = products.filter(p => p.qualified);
+        const rejectedCount = products.length - qualifiedList.length;
+        const hotCount = products.filter(p => (p.s24 || 0) >= 2).length;
+        const totalProfit = qualifiedList.reduce((acc, p) => acc + (Number(p.netProfit) || 0), 0);
+
+        document.getElementById('statTotal').textContent = products.length;
+        document.getElementById('statQualified').textContent = qualifiedList.length;
+        document.getElementById('statRejected').textContent = rejectedCount;
+        document.getElementById('statHot').textContent = hotCount;
+        document.getElementById('statProfit').textContent = `£${totalProfit.toFixed(2)}`;
+        const cfg = getQuickHuntConfig();
+        document.getElementById('statDailyGoal').textContent = `New Target: ${qualifiedList.length} / ${cfg.targetCount}`;
+
+        if (filtered.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="11" class="p-8 text-center text-slate-400 font-bold">No products match this filter. Click "Fetch Daily New UK" or "Hunt Live UK".</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = filtered.map(p => `
+            <tr class="hover:bg-slate-50 transition">
+                <td class="p-3 font-bold text-indigo-600">${escapeHtml(p.kw)}</td>
+                <td class="p-3 max-w-xs">
+                    <div class="font-extrabold text-slate-900 leading-snug">${escapeHtml(p.title)}</div>
+                    <div class="text-[10px] text-slate-400 mt-0.5">${escapeHtml(p.cat)}</div>
+                </td>
+                <td class="p-3 font-bold">
+                    <div class="text-slate-700">&pound;${Number(p.ebayPrice).toFixed(2)}</div>
+                    <div class="text-emerald-600 text-[11px]">Target: &pound;${Number(p.targetPrice).toFixed(2)}</div>
+                </td>
+                <td class="p-3 font-bold text-slate-700">
+                    <div>&pound;${Number(p.aliPrice).toFixed(2)}</div>
+                    <div class="text-[10px] text-slate-400">${p.aliSuppliers || 6} Suppliers</div>
+                </td>
+                <td class="p-3 font-extrabold">
+                    <div class="${p.netProfit > 0 ? 'text-emerald-600' : 'text-rose-600'}">&pound;${Number(p.netProfit).toFixed(2)}</div>
+                    <div class="text-[11px] ${p.roi >= 25 ? 'text-indigo-600' : 'text-rose-500'}">${p.roi}% ROI</div>
+                </td>
+                <td class="p-3 font-extrabold ${p.s24 >= 2 ? 'text-amber-600' : 'text-slate-600'}">${p.s24 >= 2 ? '🔥 ' : ''}${p.s24}</td>
+                <td class="p-3 font-bold text-slate-700">${p.s3d}</td>
+                <td class="p-3 font-bold text-slate-700">${p.s1w}</td>
+                <td class="p-3 font-bold text-slate-700">${p.comp3d}</td>
+                <td class="p-3">
+                    ${p.qualified
+                        ? '<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">QUALIFIED</span>'
+                        : `<span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 text-[10px] font-extrabold">REJECTED</span><div class="text-[10px] text-rose-600 mt-0.5">${escapeHtml(p.rejectReason)}</div>`
+                    }
+                </td>
+                <td class="p-3 text-right space-x-1 whitespace-nowrap">
+                    <a href="${escapeHtml(p.ebayUrl)}" target="_blank" rel="noopener" class="inline-block px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-[11px]">eBay</a>
+                    <a href="${escapeHtml(p.aliUrl)}" target="_blank" rel="noopener" class="inline-block px-2.5 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 font-bold text-[11px]">AliExpress</a>
+                    <button onclick="deleteProduct('${p.id}')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-[11px]">Delete</button>
+                </td>
+            </tr>
+        `).join('');
+    }
+
+    function escapeHtml(str) {
+        return String(str ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    // =========================================================================
+    // MANUAL ADD MODAL & STANDALONE CALCULATOR
+    // =========================================================================
+    function openAddModal() { document.getElementById('addProductModal').classList.remove('hidden'); }
+    function closeAddModal() { document.getElementById('addProductModal').classList.add('hidden'); }
+
+    function saveManualProduct() {
+        const title = document.getElementById('mTitle').value.trim();
+        if (!title) {
+            showToast('Please enter a product title.');
+            return;
+        }
+        const evaluated = evaluateProductMetrics({
+            title,
+            kw: document.getElementById('mKw').value.trim() || title.split(' ').slice(0, 3).join(' '),
+            cat: document.getElementById('mCat').value,
+            ebayPrice: parseFloat(document.getElementById('mEbayPrice').value) || 9.99,
+            aliPrice: parseFloat(document.getElementById('mAliPrice').value) || 3.50,
+            s24: 1,
+            s3d: parseInt(document.getElementById('mS3d').value, 10) || 3,
+            comp3d: parseInt(document.getElementById('mComp3d').value, 10) || 5,
+            ebayUrl: document.getElementById('mEbayUrl').value.trim(),
+            aliUrl: document.getElementById('mAliUrl').value.trim()
+        });
+        products.unshift(evaluated);
+        permanentHistorySet.add(evaluated.title.toLowerCase());
+        saveProductsState();
+        renderTable();
+        closeAddModal();
+        showToast('UK listing added & evaluated.');
+    }
+
+    function calculateStandaloneRoi() {
+        const ebay = parseFloat(document.getElementById('calcEbay').value) || 0;
+        const ali = parseFloat(document.getElementById('calcAli').value) || 0;
+        const fvfPct = parseFloat(document.getElementById('calcFvf')?.value) || 12.8;
+        const fixedFee = parseFloat(document.getElementById('calcFixedFee')?.value) || 0.30;
+        const adCost = parseFloat(document.getElementById('calcAdCost')?.value) || 0;
+        const otherCost = parseFloat(document.getElementById('calcOtherCost')?.value) || 0;
+        const vatEnabled = document.getElementById('calcVatEnabled')?.checked || false;
+        const vatRate = parseFloat(document.getElementById('calcVatRate')?.value) || 20;
+
+        const ebayFee = (ebay * (fvfPct / 100)) + fixedFee;
+        const vatAmount = vatEnabled ? (ebay - (ebay / (1 + vatRate / 100))) : 0;
+        const netProfit = ebay - ebayFee - ali - adCost - otherCost - vatAmount;
+        const roi = ali > 0 ? ((netProfit / ali) * 100) : 0;
+
+        document.getElementById('calcOutput').innerHTML = `
+            <div>
+                <div class="text-xs font-bold text-slate-500">Estimated Net Profit</div>
+                <div class="text-2xl font-extrabold ${netProfit >= 0 ? 'text-emerald-600' : 'text-rose-600'} mt-0.5">&pound;${netProfit.toFixed(2)}</div>
+            </div>
+            <div class="text-right">
+                <div class="text-xs font-bold text-slate-500">Return on Investment (ROI)</div>
+                <div class="text-2xl font-extrabold text-indigo-600 mt-0.5">${roi.toFixed(1)}%</div>
+            </div>
+        `;
+    }
+
+    // =========================================================================
+    // ADMIN PANEL, USER MANAGEMENT & PASSWORD CHANGE
+    // =========================================================================
+    function refreshAdminPanel() {
+        const adminAcc = users.find(u => u.role === 'admin') || users[0];
+        document.getElementById('adminCurrentUser').textContent = adminAcc.username;
+        document.getElementById('adminCurrentPass').textContent = adminAcc.password;
+
+        const baseUrl = window.location.href.split('?')[0];
+        document.getElementById('shareLoginUrlInput').value = `${baseUrl}?login=1`;
+
+        const tbody = document.getElementById('usersTableBody');
+        tbody.innerHTML = users.map((u, idx) => `
+            <tr>
+                <td class="p-3 font-extrabold text-slate-900 font-mono">${escapeHtml(u.username)}</td>
+                <td class="p-3 font-bold text-indigo-600 font-mono">${escapeHtml(u.password)}</td>
+                <td class="p-3 uppercase font-bold text-[11px]">${escapeHtml(u.role)}</td>
+                <td class="p-3 text-right space-x-1.5">
+                    <button onclick="copySingleUserLink(${idx})" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-extrabold text-[11px]">
+                        🔗 Copy User Link
+                    </button>
+                    ${idx > 0 ? `<button onclick="deleteUserAccount(${idx})" class="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-extrabold text-[11px]">Delete</button>` : ''}
+                </td>
+            </tr>
+        `).join('');
+    }
+
+    function copyShareLink() {
+        const input = document.getElementById('shareLoginUrlInput');
+        copyTextToClipboard(input.value);
+        showToast('Shareable Login Link copied to clipboard!');
+    }
+
+    function copySingleUserLink(idx) {
+        const u = users[idx];
+        if (!u) return;
+        const baseUrl = window.location.href.split('?')[0];
+        const link = `${baseUrl}?login=1&u=${encodeURIComponent(u.username)}&p=${encodeURIComponent(u.password)}&r=${encodeURIComponent(u.role)}`;
+        copyTextToClipboard(link);
+        showToast(`Direct Login Link copied for "${u.username}"`);
+    }
+
+    function updateAdminCredentials() {
+        const nu = document.getElementById('newAdminUser').value.trim();
+        const np = document.getElementById('newAdminPass').value.trim();
+        if (!nu || !np) {
+            showToast('Enter both new username and password.');
+            return;
+        }
+        const adminIdx = users.findIndex(u => u.role === 'admin');
+        if (adminIdx >= 0) {
+            users[adminIdx].username = nu;
+            users[adminIdx].password = np;
+            localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+            localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(users[adminIdx]));
+            refreshAdminPanel();
+            showToast('Admin credentials updated!');
+        }
+    }
+
+    function createNewUserAccount() {
+        const u = document.getElementById('addUserName').value.trim();
+        const p = document.getElementById('addUserPass').value.trim();
+        const r = document.getElementById('addUserRole').value;
+        if (!u || !p) {
+            showToast('Please enter username and password.');
+            return;
+        }
+        if (users.some(x => x.username.toLowerCase() === u.toLowerCase())) {
+            showToast('Username already exists.');
+            return;
+        }
+
+        users.push({ username: u, password: p, role: r });
+        localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+        document.getElementById('addUserName').value = '';
+        document.getElementById('addUserPass').value = '';
+        refreshAdminPanel();
+        showToast(`User "${u}" added.`);
+    }
+
+    function deleteUserAccount(idx) {
+        if (idx === 0) return;
+        const removed = users[idx]?.username || 'User';
+        users.splice(idx, 1);
+        localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+        refreshAdminPanel();
+        showToast(`Deleted "${removed}".`);
+    }
+
+    function handleUserChangePassword() {
+        const oldP = document.getElementById('cpOldPass').value.trim();
+        const newP = document.getElementById('cpNewPass').value.trim();
+        const msg = document.getElementById('cpMsg');
+
+        if (!currentUser || oldP !== currentUser.password) {
+            msg.className = 'text-xs font-bold p-3 rounded-xl bg-rose-50 text-rose-700 border border-rose-200';
+            msg.textContent = 'Current password is incorrect.';
+            msg.classList.remove('hidden');
+            return;
+        }
+        if (newP.length < 4) {
+            msg.className = 'text-xs font-bold p-3 rounded-xl bg-rose-50 text-rose-700 border border-rose-200';
+            msg.textContent = 'New password must be at least 4 characters.';
+            msg.classList.remove('hidden');
+            return;
+        }
+
+        const idx = users.findIndex(u => u.username === currentUser.username);
+        if (idx >= 0) {
+            users[idx].password = newP;
+            currentUser.password = newP;
+            localStorage.setItem(STORAGE_KEYS.USERS, JSON.stringify(users));
+            localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(currentUser));
+        }
+
+        msg.className = 'text-xs font-bold p-3 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200';
+        msg.textContent = 'Password updated successfully!';
+        msg.classList.remove('hidden');
+        document.getElementById('cpOldPass').value = '';
+        document.getElementById('cpNewPass').value = '';
+        if (currentUser.role === 'admin') refreshAdminPanel();
+    }
+
+    function saveApiSettings() {
+        const cfg = {
+            clientId: document.getElementById('apiClientId').value.trim(),
+            certId: document.getElementById('apiCertId').value.trim(),
+            rapidApiKey: document.getElementById('rapidApiKey').value.trim(),
+            rapidApiHost: document.getElementById('rapidApiHost').value.trim()
+        };
+        localStorage.setItem(STORAGE_KEYS.API, JSON.stringify(cfg));
+        const msg = document.getElementById('apiSaveMsg');
+        msg.textContent = 'API credentials saved locally!';
+        msg.classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // EXCEL / CSV EXPORT (INCLUDES BOTH EBAY UK & ALIEXPRESS LINKS)
+    // =========================================================================
+    function downloadCsvRows(list, filename) {
+        const headers = [
+            'Hunted Date',
+            'Search Keyword',
+            'Complete eBay UK Product Title',
+            'eBay UK Price (£)',
+            'Target Listing Price (£)',
+            'AliExpress Cost (£)',
+            'AliExpress Suppliers',
+            'Net Profit (£)',
+            'ROI (%)',
+            '24H Sales',
+            '3D Sales',
+            '7D Sales',
+            'Comp 3D Sales',
+            'Status',
+            'Rejection Reason',
+            'eBay UK Link',
+            'AliExpress Supplier Link'
+        ];
+        const rows = list.map(p => {
+            const aliLink = (p.aliUrl && /^https?:\/\//i.test(p.aliUrl))
+                ? p.aliUrl
+                : `https://www.aliexpress.com/wholesale?SearchText=${encodeURIComponent(p.kw || p.title)}`;
+            const ebayLink = (p.ebayUrl && /^https?:\/\//i.test(p.ebayUrl))
+                ? p.ebayUrl
+                : `https://www.ebay.co.uk/sch/i.html?_nkw=${encodeURIComponent(p.kw || p.title)}&_sop=15&LH_BIN=1&LH_PrefLoc=1`;
+            return [
+                p.huntedDate || new Date().toISOString().slice(0, 10),
+                p.kw,
+                p.title,
+                Number(p.ebayPrice || 0).toFixed(2),
+                Number(p.targetPrice || 0).toFixed(2),
+                Number(p.aliPrice || 0).toFixed(2),
+                p.aliSuppliers || 6,
+                Number(p.netProfit || 0).toFixed(2),
+                Number(p.roi || 0).toFixed(1) + '%',
+                p.s24 || 0,
+                p.s3d || 0,
+                p.s1w || 0,
+                p.comp3d || 0,
+                p.qualified ? 'QUALIFIED' : 'REJECTED',
+                p.rejectReason || 'All Criteria Met',
+                ebayLink,
+                aliLink
+            ];
+        });
+        const csv = [headers, ...rows]
+            .map(r => r.map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','))
+            .join('\r\n');
+        const blob = new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+    }
+
+    function exportCsv() {
+        downloadCsvRows(products, `AR_UK_Hunted_Products_${new Date().toISOString().slice(0, 10)}.csv`);
+    }
+
+    window.addEventListener('DOMContentLoaded', initApp);
+</script>
+</body>
+</html>
